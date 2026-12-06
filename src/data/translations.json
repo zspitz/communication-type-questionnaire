@@ -1,0 +1,142 @@
+{
+  "he": {
+    "isRtl": true
+  },
+  "en": {
+    "isRtl": false,
+
+    "תרגיל סגנונות תקשורת": "Communication Styles Exercise",
+    "קבוצת תוצאות חדשה": "New result set",
+    "מחיקת קבוצת תוצאות": "Delete result set",
+    "שם קבוצת התוצאות": "Result set name",
+    "התרשים יוצג כאן": "The graph will appear here",
+    "קבוצת תוצאות": "Result set",
+    "נענו": "Answered",
+    "סה\"כ": "Total",
+    "משימתי": "Task-oriented",
+    "אנליטי": "Analytical",
+    "יזם": "Initiative",
+    "תומך": "Supportive",
+    "רשמי": "Formal",
+    "דומיננטי": "Dominant",
+    "לא רשמי": "Informal",
+    "פאסיבי": "Passive",
+
+    "איך אתה מדבר אליי? 01": "How do you communicate with me? 01",
+    "איך אתה מדבר אליי? 02": "How do you communicate with me? 02",
+
+    "f3dbdc30-f2a4-4d02-b61d-74c37ea25bbc.מהיר וספונטני": "Quick and spontaneous",
+    "f3dbdc30-f2a4-4d02-b61d-74c37ea25bbc.מחושב בכל דבר ודבר": "Careful and calculated in everything",
+
+    "b6e9d288-4fd5-4a41-8cdc-53da42661bf2.פועל בצורה אקראית וספונטנית": "Acts randomly and spontaneously",
+    "b6e9d288-4fd5-4a41-8cdc-53da42661bf2.פועל בצורה שיטתית": "Acts systematically",
+
+    "54c549e8-5b6d-4c3a-9f12-8bfb03d9b1e6.יוצר קירבה": "Creates closeness",
+    "54c549e8-5b6d-4c3a-9f12-8bfb03d9b1e6.יוצר ריחוק": "Creates distance",
+
+    "85312faf-b325-4e92-860a-fbae41eda2f2.מלא אנרגיה": "Full of energy",
+    "85312faf-b325-4e92-860a-fbae41eda2f2.מאופק": "Reserved",
+
+    "5e188a4a-0a76-49eb-85f3-006c38d2360a.מתלבש איך שבא לי": "Dresses however I feel like",
+    "5e188a4a-0a76-49eb-85f3-006c38d2360a.מתלבש בהתאם למצופה ממני": "Dresses according to expectations",
+
+    "2083dd61-f320-467b-9955-eac542771331.מרשה לעצמי לבטא במיידיות את מה שיושב לי על הלב": "Immediately expresses what is on my mind",
+    "2083dd61-f320-467b-9955-eac542771331.ענייני ושומר על הרגשות שלי": "Matter-of-fact and keeps my feelings to myself",
+
+    "3d3b954b-2c15-4d08-9f58-e903557107bd.מתייחס ומתמקד ביחסי אנוש": "Focuses primarily on interpersonal relationships",
+    "3d3b954b-2c15-4d08-9f58-e903557107bd.מתייחס ומתמקד ראשית במשימה": "Focuses primarily on the task",
+
+    "5f70b378-542a-4940-bc55-1c25817aa8f9.בלתי מאורגן": "Disorganized",
+    "5f70b378-542a-4940-bc55-1c25817aa8f9.מאורגן": "Organized",
+
+    "ae3d2bdc-1c16-4b23-8fae-9e5d78dfa926.אינטואיטיבי": "Intuitive",
+    "ae3d2bdc-1c16-4b23-8fae-9e5d78dfa926.בודק ובוחן": "Checks and examines",
+
+    "38900659-baaa-42ef-9ca3-9bea7dda1fd0.מתעניין איך אנשים מרגישים כלפי הסיטואציה": "Interested in how people feel about the situation",
+    "38900659-baaa-42ef-9ca3-9bea7dda1fd0.מתעניין בעובדות ובנתונים של הסיטואציה": "Interested in the facts and details of the situation",
+
+    "8f77c118-2a50-4832-9733-14b77fa5557c.גמיש. התוכניות יכולות להשתנות תמיד...": "Flexible. Plans can always change...",
+    "8f77c118-2a50-4832-9733-14b77fa5557c.מנהל לוח זמנים מסודר ומאורגן": "Maintains an orderly, organized schedule",
+
+    "bbf21055-7a90-4af1-892f-bb666272a9c0.לא שועה למוסכמות": "Does not conform to conventions",
+    "bbf21055-7a90-4af1-892f-bb666272a9c0.שגרתי": "Conventional",
+
+    "677e7769-89d3-4a9a-a85c-03cee275e27a.לא חושב בתבניות": "Does not think in patterns",
+    "677e7769-89d3-4a9a-a85c-03cee275e27a.מובנה": "Structured",
+
+    "791c2f8f-b53b-43ee-be83-4a5256e62786.זז באופן ספונטני ומשוחרר": "Moves spontaneously and freely",
+    "791c2f8f-b53b-43ee-be83-4a5256e62786.מודע באופן קבוע לגופי": "Constantly aware of my body",
+
+    "74e3baf7-c64d-45c1-8318-e9a99f5acd10.גמיש": "Flexible",
+    "74e3baf7-c64d-45c1-8318-e9a99f5acd10.נוקשה": "Rigid",
+
+    "77d9095d-ceec-47c5-a499-bb69ba09fa1d.גולש תוך כדי דיון לנושאים שאינם קשורים למשימה": "Drifts during discussions to topics unrelated to the task",
+    "77d9095d-ceec-47c5-a499-bb69ba09fa1d.ממוקד משימה": "Task-focused",
+
+    "f5d2dc46-6397-4781-b6ec-2bc0b5a456c5.זורם": "Goes with the flow",
+    "f5d2dc46-6397-4781-b6ec-2bc0b5a456c5.עקבי בהחלטות": "Consistent in decisions",
+
+    "e21e2ce3-0da0-463d-bacb-d71140519541.מעורב עם הבריות": "Engages with others",
+    "e21e2ce3-0da0-463d-bacb-d71140519541.שומר מרחק": "Keeps a distance",
+
+    "35b3df7c-760c-4ccf-b36a-47bd804d468e.נשען לפנים כשמבקש משהו או מבטא את דעתי": "Leans forward when making a request or expressing an opinion",
+    "35b3df7c-760c-4ccf-b36a-47bd804d468e.יושב שעון לאחור כשמבקש משהו או מבטא את דעתי": "Leans back when making a request or expressing an opinion",
+
+    "d9edadd6-2fd7-400c-87fb-add782d4a402.מחכה שמישהו יזום ומשתף פעולה": "Waits for someone else to take the initiative and cooperates",
+    "d9edadd6-2fd7-400c-87fb-add782d4a402.יוזם ראשון": "Takes the initiative",
+
+    "54c6625f-7287-4b8e-9ae3-6fe62346a408.שואל אחרים מה צריך לעשות": "Asks others what needs to be done",
+    "54c6625f-7287-4b8e-9ae3-6fe62346a408.פועל בצורה שיטתית מסביר לאחרים מה צריך לעשות": "Acts systematically and explains to others what needs to be done",
+
+    "fbd2d445-a975-4464-aba2-5cbbe1f0ed76.לוקח לי זמן לקבל החלטות": "Takes me time to make decisions",
+    "fbd2d445-a975-4464-aba2-5cbbe1f0ed76.מחליט במהירות": "Makes decisions quickly",
+
+    "5bbe71c1-c699-4b95-89e0-b8a5e5d3a7c6.זז לאט": "Moves slowly",
+    "5bbe71c1-c699-4b95-89e0-b8a5e5d3a7c6.זז מהר": "Moves quickly",
+
+    "7ca60b74-0dcd-46b3-989a-037544c5f010.שקט": "Quiet",
+    "7ca60b74-0dcd-46b3-989a-037544c5f010.רועש": "Loud",
+
+    "4cb2d52c-fe35-4e11-8172-347645f6fe42.מקשיב": "Listens",
+    "4cb2d52c-fe35-4e11-8172-347645f6fe42.דברן": "Talkative",
+
+    "35d785c3-dc7b-4845-b9d0-06678aaaba4a.מדבר בטון שקט": "Speaks in a quiet tone",
+    "35d785c3-dc7b-4845-b9d0-06678aaaba4a.מדבר בטון רם וגבוה": "Speaks in a loud, high-pitched tone",
+
+    "2bace161-7123-4216-ba71-7cb3410fac2a.מדבר ללא הבעות. קשה לדעת מה עובר עליי": "Speaks without expressions. It is hard to tell what I am thinking",
+    "2bace161-7123-4216-ba71-7cb3410fac2a.משתמש בהבעות פנים וידיים": "Uses facial expressions and hand gestures",
+
+    "47c16dc0-097c-46ea-9293-b857207ac9ef.מקבל בהבנה": "Accepts things understandingly",
+    "47c16dc0-097c-46ea-9293-b857207ac9ef.מאתגר": "Challenges",
+
+    "9aa1e1ad-36eb-4c26-bea8-d8b6ae3b34fd.חושב ועושה חשבונות לפני שמתמודד עם מה שמפריע לי": "Thinks things through before addressing what bothers me",
+    "9aa1e1ad-36eb-4c26-bea8-d8b6ae3b34fd.מתמודד עם מה שמפריע לי באופן ישיר ומיידי": "Addresses what bothers me directly and immediately",
+
+    "c32092ae-438f-4cf1-a5fc-0979155a3f2d.לא לוחץ על אחרים לקבל החלטה": "Does not pressure others to make a decision",
+    "c32092ae-438f-4cf1-a5fc-0979155a3f2d.לוחץ על אחרים להגיע להחלטה": "Pressures others to reach a decision",
+
+    "84fb705e-97bf-447a-81c5-972f03657885.שואל שאלות": "Asks questions",
+    "84fb705e-97bf-447a-81c5-972f03657885.מצהיר הצהרות": "Makes statements",
+
+    "733b9310-e3a3-4d5d-82b6-093f94d53228.אומר את דעתי בסמוי": "Expresses my opinion indirectly",
+    "733b9310-e3a3-4d5d-82b6-093f94d53228.אומר את דעתי ומתמודד בגלוי": "Expresses my opinion and addresses things openly",
+
+    "b247a851-79d4-4b80-91e5-e7a3b9415d5d.מסכים ומשתתף": "Agrees and participates",
+    "b247a851-79d4-4b80-91e5-e7a3b9415d5d.מתווכח": "Argues",
+
+    "f4d4dccf-6864-4610-a26f-b54ac4001de3.מבליע": "Suppresses",
+    "f4d4dccf-6864-4610-a26f-b54ac4001de3.מבטא": "Expresses",
+
+    "4d22e4db-0ac8-4cbb-bd8a-70e98ff7e0fd.לא לוקח סיכונים": "Avoids taking risks",
+    "4d22e4db-0ac8-4cbb-bd8a-70e98ff7e0fd.לוקח סיכונים": "Takes risks",
+
+    "a99ec128-192b-4325-ac3b-1d768e8eff86.מנתק מגע עם מי ש\"מסדר אותי\"": "Cuts off contact with someone who takes advantage of me",
+    "a99ec128-192b-4325-ac3b-1d768e8eff86.מתמודד עם מי ש\"מסדר אותי\"": "Confronts someone who takes advantage of me",
+
+    "504c4c47-d5a6-4a78-8d6c-25ae3d1223c9.נשלט": "Controlled",
+    "504c4c47-d5a6-4a78-8d6c-25ae3d1223c9.משתלט": "Dominates",
+
+    "89cecfce-ee1e-4ede-9dde-4eb2bc755706.אוהב לפעול בסביבה מוכרת ללא שינויים": "Prefers working in a familiar environment without changes",
+    "89cecfce-ee1e-4ede-9dde-4eb2bc755706.פועל היטב במצבי לחץ": "Performs well under pressure"
+  }
+}

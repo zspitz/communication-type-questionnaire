@@ -48,6 +48,7 @@ export default defineConfig([
                 maxBOF: 0,
             }],
             '@stylistic/eol-last': ['error', 'always'],
+            '@stylistic/max-len': 'off',
 
             'prefer-arrow/prefer-arrow-functions': ['warn'],
 
