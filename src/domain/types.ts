@@ -3,6 +3,10 @@ export type ResultSetId = string
 
 export type Score = 1 | 2 | 3 | 4 | 5 | 6
 
+export const DEFAULT_SCORE: Score = 3
+export const MIN_SCORE: Score = 1
+export const MAX_SCORE: Score = 6
+
 export type AssessmentItem = {
     id: ItemId
     minText: string
