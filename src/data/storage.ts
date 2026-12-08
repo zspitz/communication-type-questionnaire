@@ -41,7 +41,7 @@ const readSettings = (resultSets: ResultSet[]): AppSettings => {
     const settings = result.success ? result.data : {}
 
     const uiLanguage =
-        settings.uiLanguage && settings.uiLanguage in translations
+        settings.uiLanguage && Object.hasOwn(translations, settings.uiLanguage)
             ? settings.uiLanguage
             : 'he'
 

@@ -98,17 +98,36 @@ describe('storage', () => {
         expect(resultSets).toEqual([])
     })
 
-    it('saves settings and result sets', () => {
+    it('saves settings and result sets, and reads them back', () => {
         const settings = {
             uiLanguage: 'he',
             activeResultSetId: resultSetId
         }
-        const resultSets: ResultSet[] = [createResultSet()]
+        const resultSets: ResultSet[] = [
+            createResultSet(
+                Object.fromEntries(
+                    itemIds.map(id => [id, DEFAULT_SCORE] as const)
+                )
+            )
+        ]
 
         saveSettings(settings)
         saveResultSets(resultSets)
 
         expect(getStoredJson(SETTINGS_KEY)).toEqual(settings)
         expect(getStoredJson(RESULT_SETS_KEY)).toEqual(resultSets)
+
+        expect(loadPersistedData()).toEqual({ settings, resultSets })
+    })
+
+    it('rejects inherited property names as unsupported languages', () => {
+        localStorage.setItem(
+            SETTINGS_KEY,
+            JSON.stringify({ uiLanguage: 'toString' })
+        )
+
+        const { settings } = loadPersistedData()
+
+        expect(settings.uiLanguage).toBe('he')
     })
 })
